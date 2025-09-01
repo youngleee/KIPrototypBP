@@ -1,0 +1,29 @@
+Personal Information:
+Name: {{name}}
+Email: {{email}}
+Phone: {{phone}}
+Date of Birth: {{birth_date}}
+
+Employment Information:
+Employer: {{employer}}
+Position: {{position}}
+Monthly Income: {{income}}€
+Employment Start Date: {{employment_start}}
+
+Current Address:
+Street: {{current_street}}
+City: {{current_city}}
+Postal Code: {{current_postal}}
+Move-in Date: {{current_move_in}}
+
+Additional Information:
+{{additional_info}}
+
+Documents Available:
+- Proof of income
+- Credit report
+- Previous landlord reference
+- Copy of ID
+- Employment contract
+
+I confirm that all information provided is accurate and complete.

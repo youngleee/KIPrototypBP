@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Apartment Application</title>
+</head>
+<body>
+    <h2>Apartment Application</h2>
+    <p>Dear Property Manager,</p>
+    
+    <p>I am writing to express my interest in the apartment listing at {{location}}.</p>
+    
+    <h3>Personal Information:</h3>
+    <ul>
+        <li><strong>Name:</strong> {{name}}</li>
+        <li><strong>Email:</strong> {{email}}</li>
+        <li><strong>Phone:</strong> {{phone}}</li>
+    </ul>
+    
+    <h3>Employment Information:</h3>
+    <ul>
+        <li><strong>Employer:</strong> {{employer}}</li>
+        <li><strong>Position:</strong> {{position}}</li>
+        <li><strong>Monthly Income:</strong> {{income}}€</li>
+    </ul>
+    
+    <h3>Additional Information:</h3>
+    <p>{{additional_info}}</p>
+    
+    <p>I am available for a viewing at your convenience and can provide all necessary documents including:</p>
+    <ul>
+        <li>Proof of income</li>
+        <li>Credit report</li>
+        <li>Previous landlord reference</li>
+        <li>Copy of ID</li>
+    </ul>
+    
+    <p>Thank you for considering my application. I look forward to hearing from you.</p>
+    
+    <p>Best regards,<br>
+    {{name}}</p>
+</body>
+</html>

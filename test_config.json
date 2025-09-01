@@ -1,0 +1,26 @@
+{
+  "personal_info": {
+    "name": "Test User",
+    "email": "test@example.com",
+    "phone": "+49 123 456789",
+    "employer": "Test Company",
+    "position": "Software Developer",
+    "monthly_income": 4000
+  },
+  "search_preferences": {
+    "default_location": "Berlin",
+    "max_price": 1500,
+    "min_size": 30,
+    "min_rooms": 1,
+    "preferred_districts": [
+      "Mitte",
+      "Kreuzberg",
+      "Friedrichshain"
+    ]
+  },
+  "application_settings": {
+    "auto_apply": false,
+    "include_documents": true,
+    "custom_message": "I'm interested in this apartment and would like to schedule a viewing."
+  }
+}
